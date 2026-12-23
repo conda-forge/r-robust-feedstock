@@ -3,7 +3,7 @@
 
 package:
   name: r-robust
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a3c02a9c9101b966907cb52b3193c4ef51864928ad99c3351edf5390532c1acc
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
